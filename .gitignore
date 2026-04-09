@@ -1,0 +1,44 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# VS Code / Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files (IMPORTANT for you)
+*.pkl
+
+*.h5
+*.model
+
+# Large datasets
+*.csv
+*.zip
+data/
+
+# Build / dist
+build/
+dist/
+
+# Streamlit config (optional)
+.streamlit/
